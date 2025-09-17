@@ -15,7 +15,8 @@ Technical Tools
 - SQL  
 - Power BI  
 
- Connect With Me   Email:ezinnembonu66@gmail.com LinkedIn: [Maryann Mbonu](https://www.linkedin.com/in/maryann-mbonu-676ab0299)  
+ Connect With Me   Email:ezinnembonu66@gmail.com   
+ LinkedIn: [Maryann Mbonu](https://www.linkedin.com/in/maryann-mbonu-676ab0299)  
 
 <!--
 **M4ryann/M4ryann** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
